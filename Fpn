@@ -1,0 +1,8 @@
+git init -b main
+git config user.name "FPN"
+git config user.email "avocatmeoshi@gmail.com"
+git add -A
+git commit -m "Initial commit: FPN — Force Publique Nationale" || true
+git remote remove origin 2>/dev/null || true
+git remote add origin https://github.com/VOTRE_COMPTE/VOTRE_DEPOT.git
+git push -u origin main
