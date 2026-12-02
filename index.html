@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>FPN — Force Publique Nationale</title>
+    <meta name="description" content="Plateforme PWA et mobile de la Force Publique Nationale : identification biométrique sans nom civil sur registre SHA-256, unités territoriales, sport, messagerie civils-militaires, tribunal militaire et solidarité." />
+    <meta property="og:title" content="FPN — Force Publique Nationale" />
+    <meta property="og:description" content="Cohésion territoriale et lien civil et militaire, registre blockchain SHA-256 anonyme, regroupements sportifs, saisine du tribunal militaire, coffre chiffré et dons solidaires." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#051932" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="FPN" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=4" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/pwa-512x512.png?v=4" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/pwa-192x192.png?v=4" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('fpn-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased selection:bg-slate-900 selection:text-white dark:selection:bg-blue-600">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
